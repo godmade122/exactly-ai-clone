@@ -15,7 +15,7 @@ a{
     position: fixed;
     width: 100%;
     z-index: 100;
-    background-color: white;
+    background-color: rgb(151, 17, 17);
 }
 .nav-logo{
     display: flex;
